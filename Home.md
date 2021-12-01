@@ -1,0 +1,6 @@
+# Welcome to the CUSTOM-CMS wiki!
+
+* The purpose of this project is to build a small Content Management System (CMS) like Drupal.
+* The Model-View-Controller (MVC) is the model followed in this project.
+* In this wiki, you will find all the required information and resources, used or referred by the contributors.
+
