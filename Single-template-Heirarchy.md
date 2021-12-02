@@ -1,1 +1,2 @@
-Drupal has a modular, hierarchical template system. Each of the components mentioned can be themed individually. The main html template includes the page template, which includes other templates, that includes other templates, and on it goes.
+* Template heirarchy in drupal
+> Drupal has a modular, hierarchical template system. Each of the components mentioned can be themed individually. The main html template includes the page template, which includes other templates, that includes other templates, and on it goes.
