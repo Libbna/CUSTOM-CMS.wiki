@@ -3,6 +3,9 @@
 * Routing maps request URI to a specific controller's method.
 * Generally, routing checks the page segment against a set of constraints. If any constraint matches, then it returns a set of values. One of the main value is the controller.
 
+## Symfony Installation
+* Follow the steps mentioned in this reference site - [Symfony Installation](https://www.tutorialspoint.com/symfony/symfony_installation.htm)
+
 ## Annotations
 * Annotation simplifies the configuration by declaring the configuration in the coding itself.
 * Annotation is nothing but providing meta information about class, methods, and properties.
