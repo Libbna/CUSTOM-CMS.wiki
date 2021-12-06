@@ -1,0 +1,21 @@
+# What is PSR?
+-> The PHP Standard Recommendation is a PHP specification published by the PHP Framework Interop Group.
+
+Files MUST use only <?php and <?= tags.
+Files MUST use only UTF-8 without BOM for PHP code.
+Files SHOULD either declare symbols (classes, functions, constants, etc.) or cause side-effects (e.g. generate output, change .ini settings, etc.) but SHOULD NOT do both.
+Namespaces and classes MUST follow an "autoloading" PSR: [PSR-0, PSR-4].
+Class names MUST be declared in StudlyCaps.
+Class constants MUST be declared in all upper case with underscore separators.
+Method names MUST be declared in camelCase.
+Ref: https://www.php-fig.org/psr/psr-1/
+
+# What is PSR-4 autoloader?
+-> This PSR describes a specification for autoloading classes from file paths. It is fully interoperable, and can be used in addition to any other autoloading specification, including PSR-0. This PSR also describes where to place files that will be autoloaded according to the specification.
+
+The term "class" refers to classes, interfaces, traits, and other similar structures.
+A fully qualified class name has the following form:
+<NamespaceName>(<SubNamespaceNames>)*<ClassName>
+
+Ref: https://www.php-fig.org/psr/psr-4/
+
