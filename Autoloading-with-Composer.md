@@ -19,3 +19,10 @@ A fully qualified class name has the following form:
 
 Ref: https://www.php-fig.org/psr/psr-4/
 
+# For autoloading implementation you need composer. 
+  - To install composer follow steps of this link, https://getcomposer.org/download/
+  - https://getcomposer.org/doc/
+  - For manual setup of PSR-4, follow this link https://thewebtier.com/php/psr4-autoloading-php-files-using-composer/
+
+_Next step is to use autoloading with Symfony/Routing. - WIP _ 
+
