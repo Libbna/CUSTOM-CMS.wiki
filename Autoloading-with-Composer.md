@@ -24,5 +24,5 @@ Ref: https://www.php-fig.org/psr/psr-4/
   - https://getcomposer.org/doc/
   - For manual setup of PSR-4, follow this link https://thewebtier.com/php/psr4-autoloading-php-files-using-composer/
 
-_Next step is to use autoloading with Symfony/Routing._ WIP 
+_Next step is to use autoloading with Symfony/Routing._ _work in progress_
 
