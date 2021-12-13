@@ -72,3 +72,6 @@ class TestController extends Controller{
 }
 ```
 * Here, if you go to /student/contact/Tom, the name "Tom" is the paramter passed via the route, so the first route is matched wherein "{name}" catches the incoming parameter then contactNameAction() is executed, which displays the name as a response.
+
+
+@TODO: add references to examples which shows how to create a new route. 
