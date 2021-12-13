@@ -24,7 +24,7 @@ Ref: https://www.php-fig.org/psr/psr-4/
   - https://getcomposer.org/doc/
   - For manual setup of PSR-4, follow this link https://thewebtier.com/php/psr4-autoloading-php-files-using-composer/
 
-*** - To check whether your classes are loading correctly or not run ~ composer -o dump-autoload** 
+  **- To check whether your classes are loading correctly or not run ~ composer -o dump-autoload** 
 
 # What is composer dump-autoload?
  -> 
