@@ -24,5 +24,11 @@ Ref: https://www.php-fig.org/psr/psr-4/
   - https://getcomposer.org/doc/
   - For manual setup of PSR-4, follow this link https://thewebtier.com/php/psr4-autoloading-php-files-using-composer/
 
+* - To check whether your classes are loading correctly or not run ~ composer -o dump-autoload *
+
+# What is composer dump-autoload?
+ -> 
+composer dump-autoload won't download a thing. It just regenerates the list of all classes that need to be included in the project (autoload_classmap. php). Ideal for when you have a new class inside your project.
+
 _Next step is to use autoloading with Symfony/Routing._ _work in progress_
 
