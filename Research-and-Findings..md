@@ -1,5 +1,6 @@
 ## This page contains all the research and findings done by the contributors.
 
+## 10th December 2021 (Friday).
 ### Ruturaj - 
 * Researched about alternate ways to pull updates in feature branch from the newly updated master branch.
   * Referred this document : [here.](https://stackoverflow.com/questions/20101994/git-pull-from-master-into-the-development-branch/20103414)
@@ -15,3 +16,9 @@
 ### Vivek - 
 * Researched on defining regions
   * https://www.w3.org/WAI/tutorials/page-structure/regions/
+
+## 14th December 2021 (Tuesday).
+### Ruturaj -
+* Researched on rendering image in search result page.
+* Went through some modules like [Search API Page](https://www.drupal.org/project/search_api_page) .
+* Finally, was able to render image via overriding search-result.html.twig file.
