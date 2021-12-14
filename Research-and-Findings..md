@@ -30,5 +30,20 @@
        In most cases this behaviour is not desirable.
    2. php closing tag should be omitted because of the occurrences of accidental white spaces or new lines after php closing tag, which may 
        start output buffering. 
-REF: - https://www.php-fig.org/psr/psr-1/
-     - https://coderedirect.com/questions/36611/psr-2-coding-standard-why-no-closing-php-tag-in-files-containing-only-php   
+   **REF:** 
+     - https://www.php-fig.org/psr/psr-1/
+     - https://coderedirect.com/questions/36611/psr-2-coding-standard-why-no-closing-php-tag-in-files-containing-only-php  
+
+
+ * REFLECTION CLASS? 
+   - The ReflectionClass class reports information about a class.  https://www.php.net/manual/en/class.reflectionclass.php
+   - Reflection provides information about the modifiers of a class or interface—whether that class is final or static, for example.
+
+   It can also reveal all the methods and data members of a class and all the modifiers applied to them.
+
+   Parameters passed to methods can also be introspected and the names of variables exposed. Through reflection it is possible to automate 
+   the documentation of built-in classes or user-defined classes.
+   https://stackoverflow.com/questions/6724660/what-are-the-reflection-classes-in-php
+
+
+
