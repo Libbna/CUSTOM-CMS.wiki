@@ -35,7 +35,7 @@
      - https://coderedirect.com/questions/36611/psr-2-coding-standard-why-no-closing-php-tag-in-files-containing-only-php  
 
 
- * **REFLECTION CLASS? **
+ * **REFLECTION CLASS?**
    - The ReflectionClass class reports information about a class.  https://www.php.net/manual/en/class.reflectionclass.php
    - Reflection provides information about the modifiers of a class or interface—whether that class is final or static, for example.
 
@@ -44,6 +44,20 @@
    Parameters passed to methods can also be introspected and the names of variables exposed. Through reflection it is possible to automate 
    the documentation of built-in classes or user-defined classes.
    https://stackoverflow.com/questions/6724660/what-are-the-reflection-classes-in-php
+
+  Example: 
+  _ Reflecting an alias will give you a reflection of the resolved class._
+
+`<?php`
+
+`class X {`
+   
+`}`
+
+`class_alias('X','Y');`
+`class_alias('Y','Z');`
+`$z = new ReflectionClass('Z');`
+`echo $z->getName(); // X`
 
 
 
