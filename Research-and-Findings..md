@@ -22,3 +22,13 @@
 * Researched on rendering image in search result page.
 * Went through some modules like [Search API Page](https://www.drupal.org/project/search_api_page) .
 * Finally, was able to render image via overriding search-result.html.twig file.
+
+### Libbna
+ * Why no closing PHP tag in files containing only PHP?
+   --> It is a good universal rule not using closing tag in php scripts. Note that everything after that closing tag is sent to client 
+       (browser) even white characters so if you're using closing tag and new line or any other white character it will be sent to browser. 
+       In most cases this behaviour is not desirable.
+   --> php closing tag should be omitted because of the occurrences of accidental white spaces or new lines after php closing tag, which may 
+       start output buffering. 
+REF: 1. https://www.php-fig.org/psr/psr-1/
+     2. https://coderedirect.com/questions/36611/psr-2-coding-standard-why-no-closing-php-tag-in-files-containing-only-php   
