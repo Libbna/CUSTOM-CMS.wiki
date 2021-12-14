@@ -24,7 +24,7 @@
 * Finally, was able to render image via overriding search-result.html.twig file.
 
 ### Libbna
- * Why no closing PHP tag in files containing only PHP?
+ * **Why no closing PHP tag in files containing only PHP?**
    1. It is a good universal rule not using closing tag in php scripts. Note that everything after that closing tag is sent to client 
        (browser) even white characters so if you're using closing tag and new line or any other white character it will be sent to browser. 
        In most cases this behaviour is not desirable.
@@ -35,7 +35,7 @@
      - https://coderedirect.com/questions/36611/psr-2-coding-standard-why-no-closing-php-tag-in-files-containing-only-php  
 
 
- * REFLECTION CLASS? 
+ * **REFLECTION CLASS? **
    - The ReflectionClass class reports information about a class.  https://www.php.net/manual/en/class.reflectionclass.php
    - Reflection provides information about the modifiers of a class or interface—whether that class is final or static, for example.
 
