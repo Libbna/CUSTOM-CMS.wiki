@@ -11,3 +11,7 @@
     - the above links are helpful in achieving to add placeholder in search field. To be more specific, add this function in your THEME.theme file `function yourtheme_form_search_block_form_alter(&$form, &$form_state) {`
       `$form['keys']['#attributes']['placeholder'][] = t('enter the terms you wish to search for');`
     `} `. 
+
+### Vivek - 
+* Researched on defining regions
+  * https://www.w3.org/WAI/tutorials/page-structure/regions/
