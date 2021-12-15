@@ -4,6 +4,12 @@
  * Go through the directory structure of translation in drupal folder and find out where is the translation folder is located. 
  * Go through the manage configuration in build-drupal-site 
 
+ _Group Discussion:_
+ * Preparation for interpod meeting
+ * Disscussed some issues faced by the contributors
+ * Discussed on implementing the model part for add a custom block
+
+
 ### December 14th 2021 (Tuesday)
 * Discussed about the implementation of regions and custom blocks.
 * Decided to work on building a custom block.
