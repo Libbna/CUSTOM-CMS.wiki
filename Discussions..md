@@ -9,6 +9,8 @@
  * Disscussed some issues faced by the contributors
  * Discussed on implementing the model part for add a custom block
 
+***
+
 
 ### December 14th 2021 (Tuesday)
 * Discussed about the implementation of regions and custom blocks.
