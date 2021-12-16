@@ -6,8 +6,8 @@
 * Namespaces and classes MUST follow an "autoloading" PSR: [PSR-0, PSR-4].
 * Class names MUST be declared in StudlyCaps.  ---> first letter of each work must be capital. e.g: StudlyCaps. 
 * Class constants MUST be declared in all upper case with underscore separators.
-  E.g: `namespace Vendor\Model;`
-
+  E.g: 
+       `namespace Vendor\Model;`
        `class Foo`
        `{`
          `const VERSION = '1.0';`
