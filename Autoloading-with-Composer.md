@@ -26,6 +26,22 @@ A fully qualified class name has the following form:
 
 Ref: https://www.php-fig.org/psr/psr-4/
 
+## NAMESPACE:- 
+   So far our classes and function have all been floating around in our applications, available by just their names. In a complex project this can quickly become a problem, especially, if you have multiple classes that do similar things and have similar names. It can also lead to name collisions with third party code from libraries. Imagine you have a class called Address and some library also has a class with that name. How should PHP know which one to use?
+
+To avoid name collision and to organize our code better, we can put classes and functions into namespaces:
+
+`<?php`
+`//file name: src/MyProject/Foo/Derp.php`
+
+`namespace "MyProject\Foo";`
+
+`class Derp`
+`{`
+  `//...`
+`}`
+Namespaces are kind of like directories for your code and they usually directly map to actual file directories, like this MyProject\Foo\Derp class that lives inside the file src/MyProject/Foo/Derp.php. Even the syntax is similar, namespaces just use a \ as a separator instead of /.
+
 # For autoloading implementation you need composer. 
   - To install composer follow steps of this link, https://getcomposer.org/download/
   - Composer init
