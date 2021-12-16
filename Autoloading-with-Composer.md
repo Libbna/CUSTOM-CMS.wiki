@@ -8,6 +8,7 @@
 * Class constants MUST be declared in all upper case with underscore separators.
   E.g: 
        `namespace Vendor\Model;`
+
        `class Foo`
        `{`
          `const VERSION = '1.0';`
