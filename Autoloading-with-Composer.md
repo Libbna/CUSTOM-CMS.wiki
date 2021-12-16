@@ -36,8 +36,8 @@ Ref: https://www.php-fig.org/psr/psr-4/
   **- To check whether your classes are loading correctly or not run ~ composer -o dump-autoload** 
 
 # What is composer dump-autoload?
- -> 
-composer dump-autoload won't download a thing. It just regenerates the list of all classes that need to be included in the project (autoload_classmap. php). Ideal for when you have a new class inside your project.
+ -> After executing composer dump-autoload the autoloader will be generated on **vendor/autoload.php.**
+ -> composer dump-autoload won't download a thing. It just regenerates the list of all classes that need to be included in the project (autoload_classmap. php). Ideal for when you have a new class inside your project.
 
 
 
