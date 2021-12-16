@@ -21,6 +21,8 @@ Ref: https://www.php-fig.org/psr/psr-4/
 
 # For autoloading implementation you need composer. 
   - To install composer follow steps of this link, https://getcomposer.org/download/
+  - Composer init
+    - _during the initialisation, it will ask if you want to install psr-4. Say YES. PSR-4 will be added to your composer.json file._
   - https://getcomposer.org/doc/
   - For manual setup of PSR-4, follow this link https://thewebtier.com/php/psr4-autoloading-php-files-using-composer/
 
@@ -30,5 +32,5 @@ Ref: https://www.php-fig.org/psr/psr-4/
  -> 
 composer dump-autoload won't download a thing. It just regenerates the list of all classes that need to be included in the project (autoload_classmap. php). Ideal for when you have a new class inside your project.
 
-_Next step is to use autoloading with Symfony/Routing._ _work in progress_
+
 
