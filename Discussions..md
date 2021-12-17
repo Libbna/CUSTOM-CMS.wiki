@@ -1,3 +1,17 @@
+### December 17th 2021 (Friday) 
+_DSM:_
+* Daily updates of the contributors.
+* Scalability of the Custom-CMS and the features that will be included in version 1.0.
+* Discussion on how to approach a high-end project or task.
+
+_Group Discussion:_
+* Discussed about the features that will be included in version 1.0 of the custom-cms.
+* Discussed the implementation of regions and different approaches related to it.
+* Discussed about the workflow followed by the contributors while theming in Drupal CMS.
+
+***
+
+
 ### December 15th 2021 (Wednesday)
  _DSM:_
  * Discussed on when we install drupal site & select default language or install any contrib module , where those languages are coming from?
