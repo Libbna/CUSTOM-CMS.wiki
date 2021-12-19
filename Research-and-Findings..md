@@ -3,7 +3,7 @@
 ## 17th December 2021 (Friday)
 ### Libbna - 
  * for creating regions in our local project we can follow 2 approaches. 
-   1. https://befused.com/drupal/twig-child-new-region/ ----- we can do just like the drupal, how the regions are created and parent & child 
+   1. https://befused.com/drupal/twig-child-new-region/ ----- we can do just like drupal, how the regions are created and parent & child 
       templates are rendered - we can do this only if it is possible in non-drupal site -- _need to do more research on it_ . 
    2. or we can create different sections like wrappers which can act like REGIONS. - Using semantic tags. 
 
