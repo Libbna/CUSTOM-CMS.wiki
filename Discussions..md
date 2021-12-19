@@ -1,6 +1,7 @@
 ### December 17th 2021 (Friday) 
 _DSM:_
 * Daily updates of the contributors.
+* Need to go through the symphony-components used by drupal. 
 * Scalability of the Custom-CMS and the features that will be included in version 1.0.
 * Discussion on how to approach a high-end project or task.
 
