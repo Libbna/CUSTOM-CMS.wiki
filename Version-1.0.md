@@ -15,3 +15,6 @@
 ### Yet to do : 
 * User Authentication.
 * Theme.
+
+### Future Scope: 
+* add a drop-down menu to give user choice / option to select in which region they want to place the content. 
