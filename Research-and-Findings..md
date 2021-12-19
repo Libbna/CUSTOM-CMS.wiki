@@ -1,5 +1,13 @@
 ## This page contains all the research and findings done by the contributors.
 
+## 17th December 2021 (Friday)
+### Libbna - 
+ * for creating regions in our local project we can follow 2 approaches. 
+   1. https://befused.com/drupal/twig-child-new-region/ ----- we can do just like the drupal, how the regions are created and parent & child 
+      templates are rendered - we can do this only if it is possible in non-drupal site -- _need to do more research on it_ . 
+   2. or we can create different sections like wrappers which can act like REGIONS. - Using semantic tags. 
+
+
 ## 16th December 2021 (Thursday)
 ### Ruturaj - 
 * Researched on a symfony component to replace the use of PHP superglobals in the custom-cms.
