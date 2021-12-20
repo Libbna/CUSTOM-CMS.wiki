@@ -2,6 +2,10 @@
 
 ### Features : 
 * User Authentication.
+  * Types of Users: 
+    1. Administrator - Access to all the features of the CMS.
+    2. Authenticated - Access to creating content in the CMS.
+    3. Anonymous - Access to view the content and articles of the CMS. 
 * Adding contact info and creating custom blocks.
 * Regions - (Header, Content and Footer).
 * Theme.
