@@ -1,4 +1,4 @@
-### December 20th 2021 (Friday) 
+### December 20th 2021 (Monday) 
 Group Discussion: 
 * Will create a CMS focused on creating blogging sites.
 * Features of version 1.0
