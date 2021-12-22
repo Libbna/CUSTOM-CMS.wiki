@@ -1,3 +1,17 @@
+### December 22th 2021 (Wednesday)
+Group Discussion: 
+* Discussed about the progress of custom cms.
+* Went through some libraries for user-authentication.
+   * [The Symfony Security Component](https://symfony.com/doc/current/components/security.html)
+   * [DeLight - IM](https://github.com/delight-im/PHP-Auth)
+   * [Social Connect](https://github.com/SocialConnect/auth)
+* Will go ahead and try to implement the Symfony Security library.
+* Discussed about the menu-links implementation.
+
+
+***
+
+
 ### December 20th 2021 (Monday) 
 Group Discussion: 
 * Will create a CMS focused on creating blogging sites.
