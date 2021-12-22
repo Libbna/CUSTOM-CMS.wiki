@@ -7,8 +7,11 @@
     2. Authenticated - Access to creating content in the CMS.
     3. Anonymous - Access to view the content and articles of the CMS. 
 * Adding contact info and creating custom blocks.
-* Regions - (Header, Content and Footer).
-* Theme.
+* Region - 
+  * Header Region : Will contain the logo, navbar, menu-links and login/signup buttons.
+  * Content Region : Will contain the main content.
+  * Footer Region : Will contain the logo, social-info, menu-links and copyright text.
+* Theme - Version 1.0 will contain a pre-defined theme which cannot be changed.
 
 ### Completed :  
 * Adding contact info and creating custom blocks.
