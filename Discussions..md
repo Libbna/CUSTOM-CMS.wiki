@@ -1,4 +1,13 @@
-### December 22th 2021 (Wednesday)
+### December 23rd 2021 (Thursday)
+* Implementation of user-authentication.
+* Menu-links issues and approach discussion.
+* Progress and scalability discussiom.
+
+***
+
+
+
+### December 22nd 2021 (Wednesday)
 Group Discussion: 
 * Discussed about the progress of custom cms.
 * Went through some libraries for user-authentication.
