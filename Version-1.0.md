@@ -24,4 +24,8 @@
 * Theme.
 
 ### Future Scope: 
-* Add a drop-down menu to give user choice / option to select in which region they want to place the content. 
+* Add a drop-down menu to give user choice / option to select in which region they want to place the content.
+* Add dynamic menu-links where authenticated user can add his/her own custom menu-link in the navbar.
+* Add more regions to the CMS such as sidebars.
+* Give authenticated user, access to create article content.
+* Add dynamic themes where authenticated user can select a desired theme.
