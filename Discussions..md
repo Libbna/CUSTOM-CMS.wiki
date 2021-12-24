@@ -1,3 +1,21 @@
+### December 24th December 2021 (Friday)
+_DSM:_ 
+* Daily updates of the interns. 
+* Discussed about what is user-experience, looked at few sites which have bad user experience ([ISRO](https://www.isro.gov.in/)).
+* Discussed about Hooks in Drupal : 
+  * Basically they are functions which are called before a particular action occurs. 
+  * Example - `hook_form_alter` is a hook which gets executed before the form template renders.
+  * Hooks are also known as event subscribers, the difference is hooks follow procedural approach and event subscribers follow OOP approach.
+  * _Note_: Hooks have an impact on the site's performance. 
+
+_Group Discussion:_
+* Discussed about the user authentication and user registration approach of the custom-cms.
+* Current Progress of the custom-cms.
+* Next tasks to do.
+* Discussed around views and attachments.
+
+***
+
 ### December 23rd 2021 (Thursday)
 * Implementation of user-authentication.
 * Menu-links issues and approach discussion.
