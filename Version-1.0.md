@@ -18,9 +18,9 @@
 
 ### In Progress : 
 * Regions.
+* User Authentication
 
 ### Yet to do : 
-* User Authentication.
 * Theme.
 
 ### Future Scope: 
