@@ -1,3 +1,19 @@
+### December 27th December 2021 (Monday)
+* Discussed about the Admin UI and the admin features of the CMS.
+  * Handling Users - assign roles, add and remove users.
+  * Handling Content - Can add, edit and delete any content of any user.
+  * Handling Roles - Will have the authority to assign roles to authenticated users.
+* Discussed about the progress and remaining tasks to do.
+  * Tasks to do - Content region implementation and sidebar region implementation.
+* Discussed few current issues. 
+* Discussed around the UI theme of the site.
+  * Colors and fonts. Reference - [Click here](https://preview.colorlib.com/#explore)
+* Adding articles to the CMS.
+
+
+***
+
+
 ### December 24th December 2021 (Friday)
 _DSM:_ 
 * Daily updates of the interns. 
