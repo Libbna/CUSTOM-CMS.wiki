@@ -1,3 +1,13 @@
+### December 28th December 2021 (Tuesday)
+* Discussed about the progress till now.
+* Discussed the approach to add content in the content region.
+* Divided tasks for further features.
+* Discussed around styling of the blog-lists on home page.
+
+
+***
+
+
 ### December 27th December 2021 (Monday)
 * Discussed about the Admin UI and the admin features of the CMS.
 * Administrator can : 
