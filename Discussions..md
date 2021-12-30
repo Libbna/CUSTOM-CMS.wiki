@@ -1,3 +1,8 @@
+### December 30th December 2021 (Thursday)
+ * Solved the issue with image upload.
+ * Solved the issue related to menu links while testing the vivek's PR. 
+ * Discussed related to theming. 
+
 ### December 29th December 2021 (Wednesday)
  * Discussed around theming.
  * Discussed about base controller and how the menus are rendering in the region. 
