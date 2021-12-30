@@ -1,3 +1,8 @@
+### December 29th December 2021 (Wednesday)
+ * Discussed around theming.
+ * Discussed about base controller and how the menus are rendering in the region. 
+ * Name for custom-cms proposed by Ruturaj. 
+
 ### December 28th December 2021 (Tuesday)
 * Discussed about the progress till now.
 * Discussed the approach to add content in the content region.
