@@ -1,3 +1,13 @@
+### January 1st 2021 (Monday)
+* Discussed around remaining tasks.
+* Distributed the tasks.
+* Shared a quick update related to DSM and Reverie CMS.
+* Talked about few issues that need a priority fix.
+
+***
+
+
+
 ### December 30th December 2021 (Thursday)
  * Solved the issue with image upload.
  * Solved the issue related to menu links while testing the vivek's PR. 
