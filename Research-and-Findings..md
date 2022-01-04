@@ -1,5 +1,10 @@
 ## This page contains all the research and findings done by the contributors.
 
+## 04th January 2022 (Tuesday)
+### Libbna - 
+ * libraries for crud operations: 
+   - https://github.com/oscarotero/simple-crud
+
 ## 17th December 2021 (Friday)
 ### Libbna - 
  * for creating regions in our local project we can follow 2 approaches. 
