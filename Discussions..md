@@ -1,3 +1,8 @@
+### January 6th 2021 (Thursday)
+ * Resolved issues related to LANDO
+ * Discussed features - dynamic logo.
+ * Where to add logo feature, and store the image in DB. 
+ 
 ### January 1st 2021 (Monday)
 * Discussed around remaining tasks.
 * Distributed the tasks.
