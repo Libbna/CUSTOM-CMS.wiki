@@ -1,7 +1,10 @@
 ### January 6th 2021 (Thursday)
  * Resolved issues related to LANDO
  * Discussed features - dynamic logo.
- * Where to add logo feature, and store the image in DB. 
+ * Where to add logo feature, and store the image in DB.
+ * Try different image library - link mentioned in findings block. 
+ * Discussed features related to site - how to add site name and favicon dynamically. 
+
  
 ### January 1st 2021 (Monday)
 * Discussed around remaining tasks.
