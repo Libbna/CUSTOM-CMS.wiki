@@ -20,8 +20,7 @@
 * Add more regions to the CMS such as sidebars.
 
 ### In Progress : 
-* Regions.
-* User Authentication
+* Minor bug fixes and wrapping up/polishing features of version 1.
 
 ### Yet to do : 
 * Theme.
