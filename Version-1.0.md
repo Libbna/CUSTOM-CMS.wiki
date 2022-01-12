@@ -30,5 +30,5 @@
 * Add a drop-down menu to give user choice / option to select in which region they want to place the content.
 * Add dynamic themes where authenticated user can select a desired theme.
 * Dynamic content for footer - About the site, location, contact number and email address.
-* A feature for admin to add a favicon of his choice
+* A feature for admin to add a favicon of his choice and option to display site name or not.
 
