@@ -3,6 +3,7 @@
 * Dynamic Footer
 * Service Container
 * Flash Messages.
+* Comment Section - with enable & disable option
 
 ### Issues to be covered in this version.
 
