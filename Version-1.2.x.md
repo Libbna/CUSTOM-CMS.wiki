@@ -1,5 +1,5 @@
 ### Features to be added in the version 1.2.x
-* Slick Slider
+* Banner Slider
 * Dynamic Footer
 * Service Container
 * Flash Messages.
