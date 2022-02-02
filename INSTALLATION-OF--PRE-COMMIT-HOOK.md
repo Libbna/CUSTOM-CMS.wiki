@@ -1,4 +1,4 @@
-# What are Git Hooks? 
+## What are Git Hooks? 
 
 **Git hooks are programs that automatically run at different points in the lifecycle of a Git repository. The most common one I see in JavaScript projects is the “pre-commit” hook.**
 
@@ -6,7 +6,7 @@ As the name suggests this runs right before a commit is made (i.e. after a devel
 
 This allows you to “hook” into the Git process to run your own code, and potentially prevent the commit. 
 
-Installation Process: 
+## Installation Process: 
  1. Go to .git/hook/ and create a file pre-commit. 
  2. In pre-commit file write bash scripts - e.g. 
     `STANDARD="Drupal,DrupalPractice"`
@@ -20,7 +20,7 @@ Installation Process:
    `chmod +x .git/hooks/pre-commit`
 4. That’s it—now whenever you git commit you’ll see - the above mentioned scripts (2.) printed in your terminal. 
 
-How can you share hooks?
+## How can you share hooks?
 
  1. .git/hooks folder isn’t shared by other people cloning your repository.
  2. So for that you can tell Git to use different directory to look for hooks. 
