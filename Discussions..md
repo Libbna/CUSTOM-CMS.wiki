@@ -3,6 +3,7 @@
 * Discussed about some features that can be added in the version 1.4.0.
   * Category wise blog listing using AJAX on the home page.
   * A taxonomy page that lists blogs of the particular taxonomy.
+  * Create a taxonomy/category dynamically and added to the category dropdown.
 * Current sprint's progress.
 
 
