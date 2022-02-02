@@ -1,4 +1,6 @@
-Git hooks are programs that automatically run at different points in the lifecycle of a Git repository. The most common one I see in JavaScript projects is the “pre-commit” hook.
+# What are Git Hooks? 
+
+**Git hooks are programs that automatically run at different points in the lifecycle of a Git repository. The most common one I see in JavaScript projects is the “pre-commit” hook.**
 
 As the name suggests this runs right before a commit is made (i.e. after a developer runs git commit in the repo).
 
