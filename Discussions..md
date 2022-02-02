@@ -1,4 +1,15 @@
-### January 6th 2021 (Thursday)
+### February 2nd 2022 (Wednesday)
+* Discussed around current issues and some solution ideas to them.
+* Discussed about some features that can be added in the version 1.4.0.
+  * Category wise blog listing using AJAX on the home page.
+  * A taxonomy page that lists blogs of the particular taxonomy.
+* Current sprint's progress.
+
+
+***
+
+
+### January 6th 2022 (Thursday)
  * Resolved issues related to LANDO
  * Discussed features - dynamic logo.
  * Where to add logo feature, and store the image in DB.
