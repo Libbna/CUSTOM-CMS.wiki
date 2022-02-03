@@ -1,3 +1,9 @@
+### February 3rd 2022 (Thursday)
+* Discussed on how to required fields.
+* Discussed the pros and cons of the dynamic category issue. 
+* Discussed on new feature - Add fields in article form dynamically. 
+
+
 ### February 2nd 2022 (Wednesday)
 * Discussed around current issues and some solution ideas to them.
 * Discussed about some features that can be added in the version 1.4.0.
