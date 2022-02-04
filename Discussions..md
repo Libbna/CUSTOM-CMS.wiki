@@ -1,3 +1,12 @@
+### February 4th 2022 (Thursday)
+ * Solved all the issues and created and tests PRs.
+ * Freezes the issues of v1.4.
+ * Discussed the parameterised issue -  https://github.com/Libbna/CUSTOM-CMS/issues/185 - how to solve this, will create sub issues and pass 
+   the reference to main issue.
+ * - Flash Message Service
+   - Session management component - to manage the sessions using symfony.
+   - Change global variables and other redirect functions using HttpFoundation. 
+
 ### February 3rd 2022 (Thursday)
 * Discussed on how to required fields.
 * Discussed the pros and cons of the dynamic category issue. 
