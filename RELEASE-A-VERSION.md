@@ -16,9 +16,10 @@
 
 
 
-EDIT:
-**Regarding freezing of requirements for any given release cycle.**
-For example, if the current release cycle is: 1.3.x
-So before releasing 1.3.0, we should be freezing the requirements for 1.4.x cycle.
-Anything new that comes up should be parked for 1.5.x and later. 
-It would be good if we can create at least 2 upcoming release plans. 
+
+### Regarding freezing of requirements for any given release cycle.
+
+* For example, if the current release cycle is: 1.3.x
+* So before releasing 1.3.0, we should be freezing the requirements for 1.4.x cycle.
+* Anything new that comes up should be parked for 1.5.x and later. 
+* It would be good if we can create at least 2 upcoming release plans. 
