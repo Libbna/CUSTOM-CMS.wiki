@@ -1,3 +1,4 @@
+## Issues to be covered in this version.
 * https://github.com/Libbna/CUSTOM-CMS/issues/278
 * https://github.com/Libbna/CUSTOM-CMS/issues/277
 * https://github.com/Libbna/CUSTOM-CMS/issues/276
