@@ -1,3 +1,7 @@
+### February 16th 2022 (Tuesday)
+ * Discussed the issues of current milestone. 
+ * Discussed about the new features - Display blogs according to category and implement Google authentication. 
+
 ### February 4th 2022 (Thursday)
  * Solved all the issues and created and tests PRs.
  * Freezes the issues of v1.4.
