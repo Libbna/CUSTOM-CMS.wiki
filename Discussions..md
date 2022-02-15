@@ -1,4 +1,4 @@
-### February 16th 2022 (Tuesday)
+### February 15th 2022 (Tuesday)
  * Discussed the issues of current milestone. 
  * Discussed about the new features - Display blogs according to category and implement Google authentication. 
 
